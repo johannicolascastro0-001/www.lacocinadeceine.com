@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cocina de Ceine - Pedidos en Línea</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>La Cocina de Ceine</h1>
+        <p>¡El sabor auténtico de la comida típica dominicana en Villa Alacrán!</p>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Nuestro Menú</h2>
+            <p>Selecciona tus platos favoritos:</p>
+
+            <div class="menu-item" data-name="Arroz y Habichuelas con Carnes" data-price="250">
+                <h3>Arroz, Habichuelas con Carne (Res, Pollo o Cerdo)</h3>
+                <p class="price">$250.00 DOP</p>
+                <input type="number" min="0" value="0" class="quantity" data-name="Arroz y Habichuelas">
+            </div>
+
+            <div class="menu-item" data-name="Sancocho" data-price="300">
+                <h3>Sancocho</h3>
+                <p class="price">$300.00 DOP</p>
+                <input type="number" min="0" value="0" class="quantity" data-name="Sancocho">
+            </div>
+
+            <div class="menu-item" data-name="Mofongo" data-price="200">
+                <h3>Mofongo</h3>
+                <p class="price">$200.00 DOP</p>
+                <input type="number" min="0" value="0" class="quantity" data-name="Mofongo">
+            </div>
+
+            <div class="menu-item" data-name="Pescado Frito con Tostones" data-price="450">
+                <h3>Pescado Frito con Tostones</h3>
+                <p class="price">$450.00 DOP</p>
+                <input type="number" min="0" value="0" class="quantity" data-name="Pescado Frito">
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section id="order-summary">
+            <h2>Tu Pedido</h2>
+            <div id="order-details">
+                <p>Total: <span id="total-amount">$0.00 DOP</span></p>
+            </div>
+            
+            <p>Confirma tu pedido y envíalo por WhatsApp:</p>
+            <button id="checkout-btn">Ordenar y Enviar por WhatsApp</button>
+        </section>
+
+        <section id="contact">
+            <h2>Contáctanos</h2>
+            <p><strong>Dirección:</strong> Calle Elena de White # 18, Villa Alacrán</p>
+            <p><strong>Teléfono:</strong> 809-550-0000</p>
+            <p><strong>WhatsApp:</strong> 809-492-0000</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 La Cocina de Ceine. Sabor dominicano inigualable.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
